@@ -1,0 +1,106 @@
+body {
+    /* Base style for the whole page */
+    font-family: "Annie Use Your Telescope", cursive;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 18px;
+    color: #333333;
+    line-height: 1.6;
+    background-color: #f4f4f4; /* Light grey background for contrast */
+    text-align: center;
+    padding-top: 50px;
+}
+
+/* ==========================================
+   1. LAYOUT & CONTAINERS
+   ========================================== */
+
+.container {
+    max-width: 700px;    /* Restricts page width */
+    margin: 0 auto;      /* Centers the entire page content */
+}
+
+.card-white {
+    background-color: #ffffff; 
+    padding: 40px;             
+    margin-bottom: 20px;       /* Spacing between different sections */
+    border-radius: 4px;        
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1); 
+    border: 1px solid #e0e0e0; /* Subtle border for clean definition */
+}
+
+/* ==========================================
+   2. REUSABLE UTILITY CLASSES (Design-Oriented)
+   ========================================== */
+
+/* Makes any image perfectly round */
+.img-circle {
+    width: 150px;          /* Forces a set size so it forms a perfect circle */
+    height: 150px;
+    object-fit: cover;     /* Prevents distortion if the image isn't perfectly square */
+    border-radius: 50%;    /* Turns the square image into a circle */
+}
+
+/* Turns standard text links into a modern, clickable button */
+.btn-blue {
+    background-color: #3498db;
+    color: #ffffff !important;  /* Ensures text is white, overriding standard link colors */
+    padding: 12px 24px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 15px;           /* Pushes it away from the paragraph above */
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-blue:hover {
+    background-color: #2980b9;
+    text-decoration: none;       /* Removes underline on hover for the button */
+}
+
+/* Inlines a list horizontally (Perfect for footer social icons) */
+.list-inline {
+    list-style: none;     /* Removes the default bullet points */
+    padding-left: 0px;    /* Removes default browser indentation */
+    margin: 20px 0 0 0;   /* Adds spacing above the list */
+}
+
+/* Targets only list items (li) that are directly inside a .list-inline element */
+.list-inline > li {
+    display: inline-block; /* Allows items to sit next to each other and take padding */
+    padding: 0px 15px;     /* Adds uniform breathing room between icons */
+}
+
+/* ==========================================
+   3. TYPOGRAPHY & STANDARD LINKS
+   ========================================== */
+
+h1, h2, h3 {
+    font-family: "Griffy", system-ui;
+}
+
+h1 {
+    color: #811358; 
+    font-weight: 400;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #E969BA; 
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+/* Standard links (not styled as buttons) */
+a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
